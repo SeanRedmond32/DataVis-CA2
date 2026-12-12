@@ -29,7 +29,7 @@ jobs:
         uses: actions/configure-pages@v6
 
       - name: Create index.html
-        run: cp CA2-X00217073.html index.html
+        run: cp index.html
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
