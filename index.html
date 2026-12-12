@@ -17,7 +17,7 @@
     <script defer="" src="js/app.js">
     </script>
 </head>
-<body>
+<body data-bs-spy="scroll" data-bs-target="#page-sidebar" data-bs-root-margin="0px 0px -60%">
 
     <div class="sticky-header">
         <span class="sticky-name">Sean Redmond</span>
@@ -69,14 +69,13 @@
     <nav id="page-sidebar" class="sidebar" aria-label="Page headings">
         <p class="sidebar-title">On this page</p>
         <ul class="sidebar-links">
-            <li><a href="#summary">Summary</a></li>
-            <li><a href="#general-key-skills">General Key Skills</a></li>
-            <li><a href="#technical-skills">Technical Skills</a></li>
-            <li><a href="#education-qualifications">Education & Qualifications</a></li>
-            <li><a href="#significant-projects-undertaken">Significant Projects Undertaken</a></li>
-            <li><a href="#work-experience">Work Experience</a></li>
-            <li><a href="#internship">Internship</a></li>
-            <li><a href="#interests-achievements">Interests & Achievements</a></li>
+            <li><a class="nav-link" href="#summary">Summary</a></li>
+            <li><a class="nav-link" href="#general-key-skills">General Key Skills</a></li>
+            <li><a class="nav-link" href="#technical-skills">Technical Skills</a></li>
+            <li><a class="nav-link" href="#education-qualifications">Education & Qualifications</a></li>
+            <li><a class="nav-link" href="#significant-projects-undertaken">Significant Projects Undertaken</a></li>
+            <li><a class="nav-link" href="#work-experience">Work Experience</a></li>
+            <li><a class="nav-link" href="#interests-achievements">Interests & Achievements</a></li>
         </ul>
         <div class="sidebar-contact" role="group" aria-label="Contact links">
             <a href="tel:+353874353048" aria-label="Call +353 874353048">
@@ -215,6 +214,12 @@
     <p><strong>Course:</strong> BSc in Computing with Software Development (Level 8)</p>
 
     <div class="education-cards">
+        <div class="card education-card mb-3">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <span class="card-title mb-0"><strong>4th Year - GPA: TBD</strong></span>
+            </div>
+        </div>
+
         <details class="card education-card mb-3" name="education-years">
             <summary class="card-header d-flex justify-content-between align-items-center">
                 <span class="card-title mb-0"><strong>3rd Year - GPA: 3.20</strong></span>
@@ -277,116 +282,180 @@
 
     <h2 id="significant-projects-undertaken">SIGNIFICANT PROJECTS UNDERTAKEN</h2>
 
-    <h3>DVD Rental Store</h3>
+    <article class="project-entry">
+        <h3>DVD Rental Store</h3>
 
-    <p>
-        A team project involving the development of an eighties and ninety’s inspired DVD rental
-        store where customers can choose from a wide variety of nostalgic movies and music to buy
-        or rent. A supplier account can be created to add products and manager accounts can be
-        created to edit products.
-    </p>
+        <p>
+            A team project involving the development of an eighties and ninety’s inspired DVD rental
+            store where customers can choose from a wide variety of nostalgic movies and music to buy
+            or rent. A supplier account can be created to add products and manager accounts can be
+            created to edit products.
+        </p>
 
-    <h4>Challenges Faced</h4>
-    <ul>
-        <li>Finding a convincing way to integrate a rental system.</li>
-        <li>Learning how to properly collaborate for a major project over GitHub for the first time.</li>
-    </ul>
+        <h4>Challenges Faced</h4>
+        <ul>
+            <li>Finding a convincing way to integrate a rental system.</li>
+            <li>Learning how to properly collaborate for a major project over GitHub for the first time.</li>
+        </ul>
 
-    <p><strong>Technologies & Tools Used:</strong> Python, Django, HTML, CSS</p>
-    <p><strong>GitHub:</strong> https://github.com/SeanRedmond32</p>
+        <h4>Technologies & Tools Used</h4>
+        <ul class="project-technologies">
+            <li><strong>Python:</strong> Used for the application's programming logic.</li>
+            <li><strong>Django:</strong> Used as the web framework for the rental store.</li>
+            <li><strong>HTML:</strong> Used to structure the web pages.</li>
+            <li><strong>CSS:</strong> Used to style the web pages.</li>
+        </ul>
+    </article>
 
-    <h3>Applegreen Research Project</h3>
+    <article class="project-entry">
+        <h3>Applegreen Research Project</h3>
 
-    <p>
-        A group-based research project, based on the question “How can Applegreen implement a
-        proactive monitoring model to ensure all its sites continue to operate smoothly?” After
-        finding a suitable solution, this information would be pitched to Applegreen employees
-        alongside the creation of a detailed report describing the feasibility and benefits of
-        the approach.
-    </p>
+        <p>
+            A group-based research project, based on the question “How can Applegreen implement a
+            proactive monitoring model to ensure all its sites continue to operate smoothly?” After
+            finding a suitable solution, this information would be pitched to Applegreen employees
+            alongside the creation of a detailed report describing the feasibility and benefits of
+            the approach.
+        </p>
 
-    <h4>Challenges Faced</h4>
-    <ul>
-        <li>Finding a suitable solution with minimal experience in the topic.</li>
-        <li>Condensing all the information in the report to a five-slide presentation while trying to make each slide concise and readable.</li>
-    </ul>
+        <h4>Challenges Faced</h4>
+        <ul>
+            <li>Finding a suitable solution with minimal experience in the topic.</li>
+            <li>Condensing all the information in the report to a five-slide presentation while trying to make each slide concise and readable.</li>
+        </ul>
+    </article>
 
-    <h3>AI-Based CVE Remediator - IBM Project</h3>
+    <article class="project-entry">
+        <h3>AI-Based CVE Remediator - IBM Project</h3>
 
-    <p>
-        A project completed in collaboration with IBM, exploring an agentic workflow for
-        automatically remediating code-level CVEs, particularly dependency vulnerabilities that
-        may not be caught by automated update tools such as Renovate.
-    </p>
+        <p>
+            A project completed in collaboration with IBM, exploring an agentic workflow for
+            automatically remediating code-level CVEs, particularly dependency vulnerabilities that
+            may not be caught by automated update tools such as Renovate.
+        </p>
 
-    <h4>Project Workflow</h4>
-    <ul>
-        <li>Pull vulnerability reports from GitHub issues and investigate the relevant CVE using repository context, web research, and CVE databases.</li>
-        <li>Use an AI agent with read, search, and write tools to analyse the affected code and prepare a remediation.</li>
-        <li>Create a JIRA issue and assign a reviewer using sprint worklog signals and a model-assisted workload estimate.</li>
-        <li>Create a pull request with the proposed code changes for human review.</li>
-    </ul>
+        <h4>Challenges Faced</h4>
+        <ul>
+            <li>Finding dependency vulnerabilities that automated update tools such as Renovate may miss.</li>
+            <li>Giving locally hosted AI models access to the tools needed to investigate and remediate vulnerabilities.</li>
+            <li>Keeping a human reviewer responsible for checking proposed code changes.</li>
+        </ul>
 
-    <p>
-        The project also explored locally hosted models through Ollama and how tool integrations
-        could enable models such as IBM Granite to participate in an agentic workflow.
-    </p>
+        <h4>Project Workflow</h4>
+        <ul>
+            <li>Pull vulnerability reports from GitHub issues and investigate the relevant CVE using repository context, web research, and CVE databases.</li>
+            <li>Use an AI agent with read, search, and write tools to analyse the affected code and prepare a remediation.</li>
+            <li>Create a JIRA issue and assign a reviewer using sprint worklog signals and a model-assisted workload estimate.</li>
+            <li>Create a pull request with the proposed code changes for human review.</li>
+        </ul>
+
+        <h4>Technologies & Tools</h4>
+        <ul class="project-technologies">
+            <li><strong>Frontend:</strong> TypeScript, selected for a lightweight VS Code extension.</li>
+            <li><strong>Backend API:</strong> FastAPI, chosen as a lightweight alternative to Django.</li>
+            <li><strong>Local AI:</strong> Ollama and IBM Granite, allowing the model to run locally without ongoing API fees.</li>
+            <li><strong>Vulnerability data:</strong> OSV.dev, an open-source source for CVE information.</li>
+            <li><strong>Issue tracking and pull requests:</strong> GitHub API.</li>
+            <li><strong>Database:</strong> SQLite for storing CVE information.</li>
+        </ul>
+    </article>
+
+    <div class="text-center mb-4">
+        <a class="btn btn-dark" href="https://github.com/SeanRedmond32"
+            target="_blank" rel="noopener noreferrer">
+            <i class="bi bi-github me-2" aria-hidden="true"></i>View GitHub Profile
+        </a>
+    </div>
 
     <h2 id="work-experience">WORK EXPERIENCE</h2>
+    <div class="row row-cols-1 row-cols-lg-2 g-3 mx-0 mb-4">
+        <div class="col">
+            <article class="card experience-card h-100">
+                <div class="card-header">
+                    <h3 class="card-title mb-0">Seasonal Sales Assistant - Dunnes Stores</h3>
+                </div>
+                <div class="card-body">
+                    <p><strong>November 2023 – December 2023</strong></p>
 
-    <h3>Seasonal Sales Assistant - Dunnes Stores</h3>
-    <p><strong>November 2023 – December 2023</strong></p>
+                    <p>
+                        Dunnes Stores Unlimited Company is an Irish multinational retail chain that
+                        primarily sells food, clothes, and household wares.
+                    </p>
+                    <h4>Main Responsibilities</h4>
+                    <p>
+                        Dealt directly with customers, providing them with assistance on where to find
+                        the assorted items across the store which required me to learn and re-learn the
+                        location of those items due to the frequent layout changes. Teamwork was crucial
+                        for restocking the required number of items by the end of the day. We would be
+                        given numerous tasks on top of restocking shelves like quickly moving to customer
+                        checkout when the stores got particularly busy and cleaning up spills and messes.
+                        The added challenges of the day would make efficient time management crucial to
+                        meeting daily deadlines.
+                    </p>
+                </div>
+            </article>
+        </div>
+        <div class="col">
+            <article class="card experience-card h-100">
+                <div class="card-header">
+                    <h3 class="card-title mb-0" id="internship">INTERNSHIP</h3>
+                </div>
+                <div class="card-body">
+                    <p>
+                        During the second semester of my third year of college, I completed an
+                        on-campus internship. Unlike a traditional internship, I had the opportunity
+                        to explore and study a variety of different topics like cloud development and
+                        machine learning, topics which are not a part of my software development course.
+                    </p>
 
-    <p>
-        Dunnes Stores Unlimited Company is an Irish multinational retail chain that primarily sells
-        food, clothes, and household wares.
-    </p>
-
-    <p>Website: http://www.dunnesstores.com</p>
-
-    <h4>Main Responsibilities</h4>
-
-    <p>
-        Dealt directly with customers, providing them with assistance on where to find the assorted
-        items across the store which required me to learn and re-learn the location of those items
-        due to the frequent layout changes. Teamwork was crucial for restocking the required number
-        of items by the end of the day. We would be given numerous tasks on top of restocking shelves
-        like quickly moving to customer checkout when the stores got particularly busy and cleaning up
-        spills and messes. The added challenges of the day would make efficient time management crucial
-        to meeting daily deadlines.
-    </p>
-
-    <h2 id="internship">INTERNSHIP</h2>
-
-    <p>
-        During the second semester of my third year of college, I completed an on-campus internship.
-        Unlike a traditional internship, I had the opportunity to explore and study a variety of
-        different topics like cloud development and machine learning, topics which are not a part
-        of my software development course.
-    </p>
-
-    <p>
-        I also got to collaborate with companies like Applegreen and earn a variety of different AWS
-        academy badges for generative AI and cloud computing.
-    </p>
-    <a class="btn btn-success credly-link" href="https://www.credly.com/users/sean-redmond.3cb25564/badges/credly"
-        target="_blank" rel="noopener noreferrer">
-        <img src="images/credly.png" alt="" aria-hidden="true">View Credly Badges
-    </a>
+                    <p>
+                        I also got to collaborate with companies like Applegreen and earn a variety of
+                        different AWS academy badges for generative AI and cloud computing.
+                    </p>
+                    <div class="text-center mb-4">
+                        <a class="btn btn-credly"
+                            href="https://www.credly.com/users/sean-redmond.3cb25564/badges/credly"
+                            target="_blank" rel="noopener noreferrer">
+                            <img class="rounded-circle me-2" src="images/credly.png" width="24" height="24"
+                                alt="" aria-hidden="true">View Credly Badges
+                        </a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
 
     <h2 id="interests-achievements">INTERESTS & ACHIEVEMENTS</h2>
 
+    <h3>Areas of Interest</h3>
+    <p>
+        I am particularly interested in software development and using technology to solve
+        practical problems. My studies and project work have let me explore web applications,
+        databases, data analysis, and cloud computing. I am also interested in artificial
+        intelligence and how local models and agentic workflows could support software development
+        and security.
+    </p>
+
     <h3>Professional / Vocational</h3>
-    <ul>
-        <li>Attended an Intro to AI course ran by Microsoft on Teams in 2023.</li>
-    </ul>
+    <p>
+        In 2023, I attended Microsoft's Introduction to AI course on Teams, giving me an opportunity
+        to explore artificial intelligence beyond my course modules. My third-year on-campus
+        internship broadened this learning through exposure to cloud development and machine
+        learning, as well as collaboration with Applegreen. I earned AWS Academy badges in
+        generative AI and cloud computing during this experience.
+    </p>
 
     <h3>Posts of Responsibility</h3>
-    <ul>
-        <li>
-            Was a student council representative in secondary school which helped develop my
-            leadership skills at an early age.
-        </li>
-    </ul>
+    <p>
+        As a student council representative in secondary school, I took on a position of
+        responsibility and began developing my leadership skills early. The experience helped
+        build confidence in representing others and contributing in a group setting. I continued
+        to develop my teamwork and communication skills through group projects during college.
+    </p>
+
+    <footer class="page-footer">
+        <p class="mb-0">References available upon request</p>
+        <a href="features.html">Bootstrap &amp; Dynamic Features</a>
+    </footer>
 </body>
 </html>
