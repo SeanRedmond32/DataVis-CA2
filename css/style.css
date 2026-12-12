@@ -22,12 +22,25 @@ h2,
 h3,
 h4 {
     color: #163c5a;
-    font: revert;
+    font-weight: bold;
     line-height: 1.25;
 }
 
 h1 {
     margin-top: 0;
+    font-size: 2em;
+}
+
+h2 {
+    font-size: 1.5em;
+}
+
+h3 {
+    font-size: 1.15em;
+}
+
+h4 {
+    font-size: 1em;
 }
 
 .sticky-header {
@@ -378,13 +391,8 @@ h1 {
 .btn-credly {
     --bs-btn-color: #fff;
     --bs-btn-bg: #f36c20;
-    --bs-btn-border-color: #f36c20;
-    --bs-btn-hover-color: var(--bs-btn-color);
-    --bs-btn-hover-bg: var(--bs-btn-bg);
-    --bs-btn-hover-border-color: var(--bs-btn-border-color);
-    --bs-btn-active-color: var(--bs-btn-color);
-    --bs-btn-active-bg: var(--bs-btn-bg);
-    --bs-btn-active-border-color: var(--bs-btn-border-color);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #ef8a4f;
 }
 
 @media (max-width: 970px) {
@@ -536,12 +544,3 @@ h1 {
 
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .sidebar {
-        transition: none;
-    }
-
-    .back-to-top {
-        transition: none;
-    }
-}

@@ -18,12 +18,6 @@ headingList.addEventListener("click", (event) => {
     }
 });
 
-document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") {
-        setSidebarOpen(false);
-    }
-});
-
 function updateBackToTop() {
     backToTop.classList.toggle("is-visible", window.scrollY > 300);
 }
@@ -31,7 +25,7 @@ function updateBackToTop() {
 backToTop.addEventListener("click", () => {
     window.scrollTo({
         top: 0,
-        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"
+        behavior: "smooth"
     });
 });
 
