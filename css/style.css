@@ -265,6 +265,38 @@ h4 {
     line-height: 1;
 }
 
+.contact-copy-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+.contact-copy-link {
+    min-width: 0;
+    color: inherit;
+    text-decoration: none;
+}
+
+.contact-copy-link:hover,
+.contact-copy-link:focus-visible {
+    color: #163c5a;
+    text-decoration: underline;
+}
+
+.contact-copy-button {
+    flex: 0 0 auto;
+}
+
+.copy-status {
+    min-height: 1.5em;
+    color: #3f704a;
+}
+
+.copy-status.is-error {
+    color: #a12929;
+}
+
 .back-to-top {
     position: fixed;
     z-index: 5;
